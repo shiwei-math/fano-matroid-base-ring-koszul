@@ -1,6 +1,6 @@
 # The Fano matroid base ring is Koszul over every field
 
-[Read the paper](main.pdf) | [LaTeX source](main.tex) | [Exact finite checks](verify_certificates.py) | [Citation](CITATION.cff)
+[Read the paper](main.pdf) | [LaTeX source](main.tex) | [Exact finite checks](verify_certificates.py) | [Citation](CITATION.cff) | [Zenodo DOI 10.5281/zenodo.25460836](https://doi.org/10.5281/zenodo.25460836)
 
 Shiwei Chen | Nanjing Tech University, Nanjing 211816, China
 
