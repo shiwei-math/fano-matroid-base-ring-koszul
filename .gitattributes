@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.pdf binary
+*.tex text eol=lf
+*.py text eol=lf
+*.cff text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+LICENSE text eol=lf
+*.json text eol=lf
+*.rup text eol=lf
