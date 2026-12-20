@@ -28,7 +28,7 @@ resolutions. One quotient in the lower step obtains its linear
 resolution from the upper step. An exact Hilbert series identity at
 each projection establishes the colons in all degrees.
 
-## Other results and limits
+## Additional results and obstructions
 
 - Section 6 excludes variable-deletion filtrations and proper regular
   flag subdivisions with Koszul Ehrhart rings on the 24-letter side.
@@ -44,8 +44,8 @@ each projection establishes the colons in all degrees.
   undecided. Section 11 explains why two failed orders also leave
   Open Problems 6.3 and 6.4 undecided.
 
-The general Koszul question (Open Problem 6.1) and the general
-quadratic-generation question remain outside these conclusions.
+Open Problem 6.1 (Koszulness of arbitrary matroid base rings) and
+quadratic generation of $I_M$ in general rank remain open.
 
 ## Reproduce the finite checks
 
